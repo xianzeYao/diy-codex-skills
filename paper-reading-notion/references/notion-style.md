@@ -62,7 +62,7 @@ Short inline examples:
 
 Use display-style formulas only when multi-line or central to the method. Do not isolate every short equation as its own paragraph.
 
-If a formula is reconstructed because the paper describes an interface but does not print an official equation, label it as `按论文描述重构，不是论文原式`. Do not invent unspecified coordinate conventions, losses, or variable semantics. Keep prompt/schema fields such as `TASK`, `PLAN`, `MOVE`, `GRIPPER`, and `VISIBLE_OBJECTS` as plain field names, not math.
+If a formula is reconstructed because the paper describes an interface but does not print an official equation, introduce it in ordinary prose (e.g. `这个过程可以写成`), without a fixed label or implying the authors printed it. Do not invent unspecified coordinate conventions, losses, or variable semantics. Keep prompt/schema fields such as `TASK`, `PLAN`, `MOVE`, `GRIPPER`, and `VISIBLE_OBJECTS` as plain field names, not math.
 
 ## Tables
 
